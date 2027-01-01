@@ -1,0 +1,43 @@
+#kc, #qb {
+	position: absolute;
+}
+
+#kc {
+	top: 10px;
+	left: 10px;
+}
+
+#qb {
+	bottom: 10px;
+	right: 10px;
+}
+
+#game {
+	display: flex;
+	flex-direction: column;
+	background: rgba(255, 255, 255, .3);
+	backdrop-filter: blur(4px);
+	border: 1px solid gray;
+	border-radius: .5em;
+	padding: 1em;
+	box-shadow: 0 0 10px 6px rgba(0, 0, 0, .3);
+	gap: .5em
+}
+
+.bot, .ready-player-one {
+	display: flex;
+	align-items: center;
+	width: 75%;
+	text-align: center;
+}
+
+.bot > div, .ready-player-one > div {
+	display: flex;
+	flex-direction: column;
+}
+
+#status-bot, #status-player {
+	background: #fff;
+	padding: .5em;
+	border-radius: .25em;
+}

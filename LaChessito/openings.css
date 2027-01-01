@@ -1,0 +1,21 @@
+h2 {
+	text-align: center;
+}
+#boards {
+	display: flex;
+	gap: .5em;
+	background: rgba(255, 255, 255, .35);
+	border: 1px solid grey;
+	border-radius: .5em;
+	padding: 1em;
+	backdrop-filter: blur(4px);
+	box-shadow: 0 0 10px 6px rgba(0, 0, 0, .3);
+}
+#boards span {
+	font-size: .8em;
+}
+
+#boards > div {
+	text-align: center;
+}
+
